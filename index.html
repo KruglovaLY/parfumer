@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PerfumeMatch AI — подбор ароматов</title><link rel="icon" href="bottle.png"><link rel="stylesheet" href="style.css"><script defer src="catalog.js"></script><script defer src="app.js"></script></head>
+<body><aside id="filters"><details open id="panel"><summary>✧ Фильтры</summary>
+<form id="filter"><label>Стойкость от <output id="longv"></output><input type="range" id="longevity" min="0" max="5" step=".1" value="0"></label>
+<label>Цена за флакон, ₽</label><div class="row"><input aria-label="Минимальная цена" id="min" type="number" min="0" step="100" placeholder="От"><input id="max" aria-label="Максимальная цена" type="number" min="0" step="100" placeholder="До"></div>
+<small>Sephora · март 2023 · 80 ₽ за доллар</small>
+<label>Источник рейтинга<select id="source"><option>Sephora</option><option>Fragrantica</option></select></label>
+<label>Рейтинг от <output id="ratev"></output><input type="range" value="0" id="rating" min="0" max="5" step=".1"></label>
+<label>Раздел Sephora<select id="section"><option value="">Все</option><option value="Women">Женский</option><option value="Men">Мужской</option></select></label>
+<label>Количество рекомендаций <output id="num"></output><input type="range" value="5" min="1" max="10" id="count"></label>
+<button type="reset">Сбросить фильтры</button><small>При выборе фильтра скрываются ароматы без соответствующих данных. Ноль снимает ограничение по оценке.</small></form></details></aside>
+<main><header><div>Персональный подбор ароматов</div><h1>Perfume<i>Match</i><sup>AI</sup></h1>1 479 ароматов　·　160 брендов</header>
+<nav><button data-view="find">Подбор</button><button data-view="mood">По настроению</button><button data-view="fav">♡ Избранное</button><button data-view="compare">Сравнение</button></nav>
+<p id="notice" aria-live="polite"></p><div id="screen"></div>
+<footer>Архивные цены Sephora за март 2023 года пересчитаны по условному курсу 80 ₽ за доллар. Стойкость отражает оценки сообщества по шкале от 1 до 5. Числа в скобках обозначают количество голосов или отзывов. Избранное сохраняется в браузере на этом устройстве.<br><br>
+<a href="https://www.scento.com/perfume-database">Scento</a> и <a href="https://www.kaggle.com/datasets/nadyinky/sephora-products-and-skincare-reviews">Nady Inky, Sephora</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://www.kaggle.com/datasets/ledecanteur/fragrantica-perfumes">Le Decanteur, Fragrantica</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Данные сопоставлены по бренду и названию, ноты переведены. Объединённая база распространяется по CC BY-NC-SA 4.0. Фото с Fragrantica загружаются с внешнего сайта. Флакон с грушей заменяет отсутствующие снимки.</footer></main></body></html>
